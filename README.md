@@ -1,4 +1,4 @@
-BusinessPlus - Static Website
+# BusinessPlus - Static Website
 
 How to run locally:
 1) Unzip this folder.
